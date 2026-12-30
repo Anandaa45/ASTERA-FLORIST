@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#234b3a;background:#f5f0e8;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;--forest:#234b3a;--ivory:#f5f0e8;--gold:#c7a66a;--rose:#d9bfc0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-width:320px}button,a{font:inherit}a{color:inherit}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}::selection{color:var(--ivory);background:var(--forest)}
+.brand-wordmark{display:flex;flex-direction:column;align-items:flex-start;white-space:nowrap}.brand-wordmark-name{font:italic 600 22px/1.1 'Playfair Display',serif;letter-spacing:-.02em}.brand-wordmark-tagline{font:500 8px/1.3 'DM Sans',sans-serif;letter-spacing:.035em;margin-top:4px}.brand-light .brand-wordmark{color:var(--ivory)}
